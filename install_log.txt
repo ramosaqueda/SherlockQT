@@ -1,0 +1,4 @@
+# Log de instalación Sherlock GUI Autónomo 
+# Fecha: 25/09/2025  9:36:01.57 
+ 
+Python instalado: NO 
